@@ -5,6 +5,6 @@
   "silent": true,
   "apkUrl": "https://github.com/352fihi-beep/siri-gemini/releases/latest/download/siri-gemini-debug.apk",
   "rulesUrl": "https://raw.githubusercontent.com/352fihi-beep/siri-gemini/main/public/ota/rules.json",
-  "rulesVersion": 84,
-  "notes": "Rules 84: expanded STT synonym coverage for battery/ANC/transparency/play/pause (pods/earbuds/noise reduction/hear-through/unpause variants). No APK bump."
+  "rulesVersion": 85,
+  "notes": "Rules 85: further STT synonym expansions for battery (juice/charge left/case level), ANC (noise reduction mode/block out the noise), transparency (ambient on), play/pause (resume it/continue the song/stop playback). No APK bump."
 }
