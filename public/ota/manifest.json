@@ -1,1 +1,10 @@
-$(cat /tmp/manifest_new.json)
+{
+  "versionCode": 19,
+  "versionName": "0.8.3-parse",
+  "channel": "debug",
+  "silent": true,
+  "apkUrl": "https://github.com/352fihi-beep/siri-gemini/releases/latest/download/siri-gemini-debug.apk",
+  "rulesUrl": "https://raw.githubusercontent.com/352fihi-beep/siri-gemini/main/public/ota/rules.json",
+  "rulesVersion": 86,
+  "notes": "Rules 86: additional STT synonym expansions for battery (case level/juice in case), ANC (noise reduction mode on/reduce the noise), transparency (ambient on please/hear through on please), play/pause (resume it please/stop playback please/continue the song now). No APK bump."
+}
