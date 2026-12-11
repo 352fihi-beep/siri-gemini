@@ -1,13 +1,1 @@
-{
-  "version": 88,
-  "rules": [
-    {
-      "id": "battery",
-      "match": [
-        "airpod battery"
-      ],
-      "action": "battery",
-      "reply": "Checking AirPods battery."
-    }
-  ]
-}
+FULL_CONTENT_FROM_FILE
