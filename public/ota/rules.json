@@ -1,1 +1,13 @@
-PLACEHOLDER
+{
+  "version": 90,
+  "rules": [
+    {
+      "id": "battery",
+      "match": [
+        "airpod battery"
+      ],
+      "action": "battery",
+      "reply": "Checking AirPods battery."
+    }
+  ]
+}
