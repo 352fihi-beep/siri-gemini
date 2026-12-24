@@ -18,7 +18,16 @@
     "how much charge left",
     "battery remaining",
     "power level",
-    "what's left on the battery"
+    "what's left on the battery",
+    "battery left",
+    "how much juice",
+    "what's the charge",
+    "charge left",
+    "battery percentage",
+    "how full is the battery",
+    "remaining battery",
+    "power remaining",
+    "how much power left"
   ],
   "anc": [
     "anc",
@@ -34,7 +43,15 @@
     "noise blocking",
     "quiet please",
     "silence the noise",
-    "noise isolation on"
+    "noise isolation on",
+    "noise cancel",
+    "cancel noise",
+    "block noise",
+    "quiet mode on",
+    "anc mode",
+    "noise reduction",
+    "silence outside",
+    "turn on anc"
   ],
   "transparency": [
     "transparency",
@@ -48,7 +65,13 @@
     "pass through",
     "transparency on",
     "let outside sound in",
-    "ambient pass through"
+    "ambient pass through",
+    "hear outside",
+    "ambient on",
+    "passthrough",
+    "outside sound",
+    "let me hear",
+    "transparency mode on"
   ],
   "play": [
     "play",
@@ -62,7 +85,13 @@
     "resume playback",
     "start the music",
     "play the track",
-    "keep playing"
+    "keep playing",
+    "play it",
+    "start",
+    "unpause",
+    "resume music",
+    "play the song",
+    "start music"
   ],
   "pause": [
     "pause",
@@ -75,6 +104,12 @@
     "pause playback",
     "hold on",
     "pause the track",
-    "stop playing"
+    "stop playing",
+    "pause it",
+    "stop it",
+    "halt",
+    "pause the music",
+    "hold",
+    "pause song"
   ]
 }
