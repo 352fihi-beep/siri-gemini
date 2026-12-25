@@ -27,7 +27,14 @@
     "how full is the battery",
     "remaining battery",
     "power remaining",
-    "how much power left"
+    "how much power left",
+    "how much battery do i have",
+    "check battery",
+    "what's my battery",
+    "earbuds battery",
+    "pods battery",
+    "how charged are they",
+    "battery check"
   ],
   "anc": [
     "anc",
@@ -51,7 +58,12 @@
     "anc mode",
     "noise reduction",
     "silence outside",
-    "turn on anc"
+    "turn on anc",
+    "turn on noise canceling",
+    "enable noise cancel",
+    "noise cancelling on",
+    "activate anc",
+    "block out the noise"
   ],
   "transparency": [
     "transparency",
@@ -71,7 +83,11 @@
     "passthrough",
     "outside sound",
     "let me hear",
-    "transparency mode on"
+    "transparency mode on",
+    "turn on transparency",
+    "ambient mode on",
+    "let me hear the outside",
+    "transparency please"
   ],
   "play": [
     "play",
@@ -91,7 +107,12 @@
     "unpause",
     "resume music",
     "play the song",
-    "start music"
+    "start music",
+    "play something",
+    "resume playing",
+    "continue playing",
+    "start the song",
+    "play the music"
   ],
   "pause": [
     "pause",
@@ -110,6 +131,10 @@
     "halt",
     "pause the music",
     "hold",
-    "pause song"
+    "pause song",
+    "pause the song",
+    "stop the song",
+    "hold the music",
+    "pause please"
   ]
 }
