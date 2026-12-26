@@ -34,7 +34,14 @@
     "earbuds battery",
     "pods battery",
     "how charged are they",
-    "battery check"
+    "battery check",
+    "how much battery is left",
+    "what's the battery percentage",
+    "check the battery level",
+    "airpods battery",
+    "buds battery",
+    "battery on the airpods",
+    "how much charge is left"
   ],
   "anc": [
     "anc",
@@ -63,7 +70,12 @@
     "enable noise cancel",
     "noise cancelling on",
     "activate anc",
-    "block out the noise"
+    "block out the noise",
+    "turn on noise cancelling",
+    "enable noise cancellation",
+    "anc on",
+    "noise cancelling mode",
+    "activate noise canceling"
   ],
   "transparency": [
     "transparency",
@@ -87,7 +99,12 @@
     "turn on transparency",
     "ambient mode on",
     "let me hear the outside",
-    "transparency please"
+    "transparency please",
+    "turn on ambient mode",
+    "enable transparency",
+    "passthrough on",
+    "ambient please",
+    "turn on passthrough"
   ],
   "play": [
     "play",
@@ -112,7 +129,11 @@
     "resume playing",
     "continue playing",
     "start the song",
-    "play the music"
+    "play the music",
+    "play now",
+    "start the playback",
+    "unpause please",
+    "begin playing"
   ],
   "pause": [
     "pause",
@@ -135,6 +156,10 @@
     "pause the song",
     "stop the song",
     "hold the music",
-    "pause please"
+    "pause please",
+    "pause now",
+    "stop now",
+    "halt the music",
+    "pause the playback"
   ]
 }
