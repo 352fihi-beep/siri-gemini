@@ -41,7 +41,24 @@
     "airpods battery",
     "buds battery",
     "battery on the airpods",
-    "how much charge is left"
+    "how much charge is left",
+    "battery life",
+    "how much power",
+    "what's the power level",
+    "earbuds charge",
+    "how full are they",
+    "charge status",
+    "percentage left",
+    "how much is left",
+    "buds charge",
+    "airpods charge",
+    "left ear battery",
+    "right ear charge",
+    "case charge",
+    "what's left",
+    "battery on left",
+    "battery on right",
+    "power left"
   ],
   "anc": [
     "anc",
@@ -75,7 +92,17 @@
     "enable noise cancellation",
     "anc on",
     "noise cancelling mode",
-    "activate noise canceling"
+    "activate noise canceling",
+    "noise cancel on",
+    "turn noise cancellation on",
+    "enable noise canceling",
+    "activate noise cancellation",
+    "quiet mode please",
+    "silence mode on",
+    "block ambient",
+    "noise off",
+    "cancel the noise",
+    "noise blocking on"
   ],
   "transparency": [
     "transparency",
@@ -104,7 +131,15 @@
     "enable transparency",
     "passthrough on",
     "ambient please",
-    "turn on passthrough"
+    "turn on passthrough",
+    "ambient",
+    "hear outside sound",
+    "pass through mode",
+    "open ear mode",
+    "let ambient in",
+    "transparency please on",
+    "ambient sound mode",
+    "passthrough mode on"
   ],
   "play": [
     "play",
@@ -133,7 +168,15 @@
     "play now",
     "start the playback",
     "unpause please",
-    "begin playing"
+    "begin playing",
+    "play it now",
+    "resume now",
+    "start now",
+    "continue music",
+    "play audio",
+    "start playback now",
+    "unpause now",
+    "play the audio"
   ],
   "pause": [
     "pause",
@@ -160,6 +203,13 @@
     "pause now",
     "stop now",
     "halt the music",
-    "pause the playback"
+    "pause the playback",
+    "pause it now",
+    "stop now please",
+    "hold music",
+    "pause the track now",
+    "stop playback",
+    "halt now",
+    "pause audio"
   ]
 }
