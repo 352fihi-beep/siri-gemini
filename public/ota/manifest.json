@@ -5,6 +5,6 @@
   "silent": true,
   "apkUrl": "https://github.com/352fihi-beep/siri-gemini/releases/latest/download/siri-gemini-debug.apk",
   "rulesUrl": "https://raw.githubusercontent.com/352fihi-beep/siri-gemini/main/public/ota/rules.json",
-  "rulesVersion": 103,
-  "notes": "Rules 103: additional STT synonyms for battery (how much battery is left, what's the battery percentage, check the battery level, airpods battery, buds battery), ANC (turn on noise cancelling, enable noise cancellation, anc on), transparency (turn on ambient mode, enable transparency, passthrough on), play (play now, start the playback), pause (pause now, stop now). Hot-patch only."
+  "rulesVersion": 104,
+  "notes": "Rules 104: additional STT synonyms for battery (battery life, how much power, earbuds charge, buds charge, airpods charge), ANC (noise cancel on, activate noise cancellation, silence mode on), transparency (ambient, hear outside sound, passthrough mode on), play (play it now, resume now, start playback now), pause (pause it now, stop playback, pause audio). Hot-patch only."
 }
