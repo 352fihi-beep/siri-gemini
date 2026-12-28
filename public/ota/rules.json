@@ -58,7 +58,16 @@
     "what's left",
     "battery on left",
     "battery on right",
-    "power left"
+    "power left",
+    "pod charge",
+    "buds power",
+    "airpods power",
+    "how much battery left on the airpods",
+    "what's the charge on the buds",
+    "pod battery level",
+    "left pod battery",
+    "right pod charge",
+    "how much juice left"
   ],
   "anc": [
     "anc",
@@ -102,7 +111,14 @@
     "block ambient",
     "noise off",
     "cancel the noise",
-    "noise blocking on"
+    "noise blocking on",
+    "turn noise cancel on",
+    "enable quiet mode",
+    "anc mode on",
+    "anc please",
+    "noise cancel please",
+    "activate silence",
+    "block out noise"
   ],
   "transparency": [
     "transparency",
@@ -139,7 +155,14 @@
     "let ambient in",
     "transparency please on",
     "ambient sound mode",
-    "passthrough mode on"
+    "passthrough mode on",
+    "turn transparency on",
+    "enable ambient",
+    "passthrough please",
+    "transparency on please",
+    "ambient on please",
+    "let sound through",
+    "hear the outside"
   ],
   "play": [
     "play",
@@ -176,7 +199,14 @@
     "play audio",
     "start playback now",
     "unpause now",
-    "play the audio"
+    "play the audio",
+    "resume the track",
+    "play the audio now",
+    "play now please",
+    "resume the music",
+    "start the audio",
+    "unpause the music",
+    "continue the playback"
   ],
   "pause": [
     "pause",
@@ -210,6 +240,15 @@
     "pause the track now",
     "stop playback",
     "halt now",
-    "pause audio"
+    "pause audio",
+    "pause the music now",
+    "stop the track",
+    "hold the song",
+    "pause playback now",
+    "stop the audio",
+    "pause now please",
+    "stop the playback",
+    "halt the track",
+    "pause the audio now"
   ]
 }
