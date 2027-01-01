@@ -101,7 +101,12 @@
     "what's the charge on the buds",
     "what's the charge on the case",
     "what's the power level",
-    "whats the battery level on the case"
+    "whats the battery level on the case",
+    "airpod battery",
+    "how much juice do the pods have",
+    "what's the charge level",
+    "battery on the left ear",
+    "case juice level"
   ],
   "anc": [
     "activate anc",
@@ -172,7 +177,10 @@
     "turn on noise canceling",
     "turn on noise cancellation",
     "turn on noise cancelling",
-    "turn on noise reduction"
+    "turn on noise reduction",
+    "noise canceling please",
+    "turn on active noise cancellation",
+    "enable noise isolation"
   ],
   "transparency": [
     "ambient",
@@ -234,7 +242,10 @@
     "turn on passthrough",
     "turn on transparency",
     "turn on transparency mode",
-    "turn transparency on"
+    "turn transparency on",
+    "hear the outside world",
+    "ambient pass through please",
+    "transparency mode on please"
   ],
   "play": [
     "begin playing",
@@ -298,7 +309,8 @@
     "unpause please",
     "unpause the music",
     "unpause the song",
-    "unpause the track"
+    "unpause the track",
+    "start the track now"
   ],
   "pause": [
     "halt",
@@ -358,6 +370,7 @@
     "stop the song please",
     "stop the track",
     "stop the track now",
-    "stop the track please"
+    "stop the track please",
+    "pause the audio please"
   ]
 }
