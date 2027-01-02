@@ -106,7 +106,20 @@
     "how much juice do the pods have",
     "what's the charge level",
     "battery on the left ear",
-    "case juice level"
+    "case juice level",
+    "how much charge do the airpods have",
+    "pods juice",
+    "airpods juice level",
+    "check the charge on left",
+    "right ear juice",
+    "case percent",
+    "how full are the buds",
+    "battery percentage of the case",
+    "what's left in the case",
+    "left pod charge level",
+    "what's the battery on the left earbud",
+    "how much juice in the case",
+    "buds juice level"
   ],
   "anc": [
     "activate anc",
@@ -180,7 +193,16 @@
     "turn on noise reduction",
     "noise canceling please",
     "turn on active noise cancellation",
-    "enable noise isolation"
+    "enable noise isolation",
+    "noise cancelling please",
+    "turn on noise isolation",
+    "activate noise cancelling mode",
+    "block the outside noise",
+    "quiet the world",
+    "enable active noise cancellation",
+    "anc mode please on",
+    "please enable noise cancellation",
+    "silence the outside world"
   ],
   "transparency": [
     "ambient",
@@ -245,7 +267,15 @@
     "turn transparency on",
     "hear the outside world",
     "ambient pass through please",
-    "transparency mode on please"
+    "transparency mode on please",
+    "let me hear the world",
+    "pass through please",
+    "ambient mode on please",
+    "hear outside world please",
+    "open the ears please",
+    "transparency please on",
+    "enable pass through",
+    "let the outside in"
   ],
   "play": [
     "begin playing",
@@ -310,7 +340,14 @@
     "unpause the music",
     "unpause the song",
     "unpause the track",
-    "start the track now"
+    "start the track now",
+    "start playing the track",
+    "resume the audio",
+    "play it please",
+    "continue the audio",
+    "unpause the audio",
+    "start the audio now",
+    "resume playback now"
   ],
   "pause": [
     "halt",
@@ -371,6 +408,13 @@
     "stop the track",
     "stop the track now",
     "stop the track please",
-    "pause the audio please"
+    "pause the audio please",
+    "pause it please",
+    "stop the audio please",
+    "halt the audio",
+    "hold the audio",
+    "pause now the music",
+    "stop the playback please",
+    "halt the song please"
   ]
 }
